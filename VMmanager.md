@@ -21,4 +21,4 @@ This solution has been tested and validated on this environment:
 * Operating System CentOS 6.7 (Linux) and KVM virtualization platform (Foreman Version 1.9.1 with Libvirt (virsh) 0.10.2)
 * Server Daemon: xinetd Version 2.3.14 (for fetching resource status from VM)
 
-Note: Solution is tested on Linux operating system. In order to be able to reduce and add CPU and memory on Linux kernel needs to be above 2.6.14 version.
+Note: Solution is tested on Linux operating system. In order to be able to reduce and add CPU and memory on Linux kernel needs to be above 2.6 version.
