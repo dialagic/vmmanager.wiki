@@ -23,7 +23,7 @@ This solution has been tested and validated on this environment:
 
 Note: Solution is tested on Linux operating system. In order to be able to reduce and add CPU and memory on Linux kernel needs to be above 2.6 version.
 
-As already previously mentioned the process of validation is executed on the KVM virtualization platforms and servers with Linux (CentOS) operating system. The application consists of two scripts (Host and VM). Host script is located on physical servers and VM script on virtual servers. Cron service that is part of the CentOS operating system and it is used to scheduled tasks (in this case Host script). There are main two steps in Host script and they are Initialization and Resources reallocation. In fist step script check how much resource are assigned to virtual servers and how much resource is available on physical server. After this script is checking the main configuration (vm_config. csv) from which it reads a list of all the servers and their corresponding parameters. Second step as six sub-steps and they are:
+As already previously mentioned the process of validation is executed on the KVM virtualization platform and servers with Linux (CentOS) operating system. The application consists of two scripts (Host and VM). Host script is located on physical servers and VM script on virtual servers. Cron service is part of the CentOS operating system and it is used to scheduled tasks (in this case Host script). Main script contains two main steps and they are Initialization and Resources reallocation. In fist step script checks how much resource are assigned to virtual servers and how much resource is available on physical server itself. After this script is checking the main configuration (vm_config. csv) from which it reads a list of all the servers and their corresponding parameters (thresholds, limits, etc.). Second step is made of six sub-steps and they are:
 1. checking resources on the virtual server,
 1. calculating free resources on the virtual server
 1. comparison of the obtained results with the initial configuration and deciding whether resources will be subtracted or added,
@@ -31,4 +31,4 @@ As already previously mentioned the process of validation is executed on the KVM
 1. adding or subtracting of resources and
 1. verifying whether the virtual server is working.
 
-During this process the main script collets information about state of the virtual server resource which are checked by VM scirpt on each virtual server. Communication between the Host and VM scripts is done using the Server Daemon (xinetd) which is presenting information to the main script over the HTTP port.
+During this process the Host script collets information about state of the virtual server resource which are checked by VM scirpt on each virtual server. Communication between the Host and VM scripts is done using the Server Daemon (xinetd) which is providing information to the Host script over the HTTP port.
