@@ -32,3 +32,5 @@ As already previously mentioned the process of validation is executed on the KVM
 1. verifying whether the virtual server is working.
 
 During this process the Host script collets information about state of the virtual server resource which are checked by VM scirpt on each virtual server. Communication between the Host and VM scripts is done using the Server Daemon (xinetd) which is providing information to the Host script over the HTTP port.
+
+Source code and config are available on: https://github.com/dialagic/vmmanager
